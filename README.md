@@ -165,7 +165,6 @@ The vendored Radiance adds `queryRaw`, which sends SQL typed by a person without
 parameter.
 
 ## Screenshots
-<img width="1254" height="1254" alt="Chibi Admiral Summons Sea Magic" src="https://github.com/user-attachments/assets/8c71447c-25ea-4940-b2dc-a5afc363e4f7" />
 <img width="1097" height="730" alt="adm3" src="https://github.com/user-attachments/assets/7bd47b1b-2018-499b-a1dd-b0e5e88a1abe" />
 <img width="989" height="670" alt="adm2" src="https://github.com/user-attachments/assets/bae68a8e-a07d-466d-ad4b-9be2698b6d30" />
 <img width="1264" height="762" alt="adm1" src="https://github.com/user-attachments/assets/016f20e3-3158-4f9f-b440-e42c05cc7efa" />
