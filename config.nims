@@ -1,0 +1,6 @@
+switch("path", thisDir() & "/src")
+switch("path", thisDir() & "/vendor/radiance/src")
+switch("path", thisDir() & "/vendor/alchemist/src")
+switch("define", "ssl")
+switch("mm", "orc")
+switch("threads", "on")
