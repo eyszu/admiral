@@ -1,4 +1,4 @@
-<img width="400" height="400" alt="Chibi Admiral Summons Sea Magic" src="https://github.com/user-attachments/assets/fe5de85e-e9d1-4d0b-860c-ddc6d3f604ca" />
+<img width="200" height="200" alt="Chibi Admiral Summons Sea Magic" src="https://github.com/user-attachments/assets/fe5de85e-e9d1-4d0b-860c-ddc6d3f604ca" />
 
 # Admiral
 
