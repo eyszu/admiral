@@ -10,9 +10,9 @@ One Nim 2 binary: the server ([Alchemist](https://gitlab.com/aceoflaguna/alchemi
 
 ## Build and run
 
-Needs Nim 2 and a C compiler. OpenSSL (libssl) is loaded at run time for TLS. Linux only, because
-Alchemist uses Linux system calls.
-Dependencies are in `vendor/`, so nothing is downloaded.
+- Linux only (epoll). On Windows use WSL2, on macOS use Docker.
+- Requires Nim 2 
+- Dependencies are in `vendor/`, so nothing is downloaded.
 
 ```sh
 nim c -d:release -o:admiral src/admiral.nim
